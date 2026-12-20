@@ -1,0 +1,8 @@
+[Unit]
+Description=Watchtower log check
+
+[Service]
+Type=oneshot
+User=admin_mjumbe
+SupplementaryGroups=adm
+ExecStart=/usr/bin/bash /home/admin_mjumbe/watchtower/run.sh

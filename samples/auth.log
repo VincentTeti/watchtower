@@ -1,0 +1,14 @@
+2026-12-13T09:00:00+03:00 Sherrif sshd-session[100]: Accepted publickey for admin_mjumbe from 192.0.2.10 port 50000 ssh2
+2026-12-13T09:01:00+03:00 Sherrif sshd-session[200]: Invalid user root from 203.0.113.5 port 40000
+2026-12-13T09:01:10+03:00 Sherrif sshd-session[201]: Invalid user admin from 203.0.113.5 port 40000
+2026-12-13T09:01:20+03:00 Sherrif sshd-session[202]: Invalid user test from 203.0.113.5 port 40000
+2026-12-13T09:01:30+03:00 Sherrif sshd-session[203]: Invalid user oracle from 203.0.113.5 port 40000
+2026-12-13T09:01:40+03:00 Sherrif sshd-session[204]: Invalid user git from 203.0.113.5 port 40000
+2026-12-13T09:01:50+03:00 Sherrif sshd-session[205]: Invalid user ubuntu from 203.0.113.5 port 40000
+2026-12-13T09:10:00+03:00 Sherrif sshd-session[300]: Failed password for deploy from 198.51.100.7 port 41000 ssh2
+2026-12-13T09:10:20+03:00 Sherrif sshd-session[300]: Failed password for deploy from 198.51.100.7 port 41000 ssh2
+2026-12-13T09:10:40+03:00 Sherrif sshd-session[300]: Failed password for deploy from 198.51.100.7 port 41000 ssh2
+2026-12-13T09:11:00+03:00 Sherrif sshd-session[300]: Failed password for deploy from 198.51.100.7 port 41000 ssh2
+2026-12-13T09:11:20+03:00 Sherrif sshd-session[300]: Failed password for deploy from 198.51.100.7 port 41000 ssh2
+2026-12-13T09:12:00+03:00 Sherrif sshd-session[300]: Accepted password for deploy from 198.51.100.7 port 41000 ssh2
+2026-12-13T09:15:00+03:00 Sherrif sshd-session[400]: Failed password for admin_mjumbe from 192.0.2.10 port 50001 ssh2
